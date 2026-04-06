@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "parcial1",
+			"Path": "C:\\Users\\victis\\Documents\\Unreal Projects\\parcial1\\Source\\parcial1.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "parcial1Editor",
+			"Path": "C:\\Users\\victis\\Documents\\Unreal Projects\\parcial1\\Source\\parcial1Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

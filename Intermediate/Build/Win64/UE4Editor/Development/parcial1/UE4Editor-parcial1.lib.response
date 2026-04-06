@@ -1,0 +1,19 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-parcial1.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\parcial1Editor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1GameMode.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1Pawn.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1Projectile.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1.init.gen.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1GameMode.gen.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1Pawn.gen.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\parcial1Projectile.gen.cpp.obj"
+"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\Default.rc2.res"
+/OUT:"C:\Users\victis\Documents\Unreal Projects\parcial1\Intermediate\Build\Win64\UE4Editor\Development\parcial1\UE4Editor-parcial1.lib"
